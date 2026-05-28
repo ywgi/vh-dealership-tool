@@ -1,0 +1,20 @@
+# Node / SvelteKit
+node_modules/
+.svelte-kit/
+build/
+.env
+.env.*
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+vendor/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
