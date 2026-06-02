@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:18
+    container_name: verhoef-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: verhoef
+      POSTGRES_PASSWORD: devpassword
+      POSTGRES_DB: verhoef
+    ports:
+      - "5432:5432"
+    volumes:
+      - verhoef-pgdata:/var/lib/postgresql
+
+volumes:
+  verhoef-pgdata:
